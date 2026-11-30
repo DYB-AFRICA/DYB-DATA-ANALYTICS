@@ -1,0 +1,301 @@
+production_id,machine_id,product_id,product_name,plant,units_produced,production_hours,operator_id,production_date,defective_units
+5001,MC-015,4,Charge Controller,Port Harcourt,600,7,112,2025-09-16,20
+5002,MC-003,5,Lithium Cell,Lagos,122,10,129,2025-11-24,19
+5003,MC-007,2,Battery,port harcourt,327,4,130,2025-06-15,18
+5004,MC-001,2,Battery,Port Harcourt,167,11,118,2025-07-18,2
+5005,MC-001,3,Inverter,Abuja,151,5,126,2025-02-28,9
+5006,MC-001,4,Charge Controller,Lagos,298,7,104,2025-08-13,22
+5007,MC-009,4,Charge Controller,Abuja,424,5,120,2025-06-01,13
+5008,MC-002,1,Solar Panel,Lagos,556,11,112,2025-11-18,6
+5009,MC-005,4,Charge Controller,Port Harcourt,509,10,108,2025-07-14,6
+5010,MC-019,1,Solar Panel,Abuja,391,4,114,2025-03-13,19
+5011,MC-009,5,Lithium Cell,lagos,89,9,119,2025-07-03,2
+5012,MC-020,1,Solar Panel,Lagos,457,9,140,2025-08-05,18
+5013,MC-005,4,Charge Controller,Port Harcourt,398,7,140,2025-04-24,6
+5014,MC-013,2,Battery,Port Harcourt,574,5,127,2025-01-04,3
+5015,MC-013,1,Solar Panel,Port Harcourt,343,10,139,2025-08-10,16
+5016,MC-016,2,Battery,Port Harcourt,155,8,114,2025-04-24,0
+5017,MC-002,1,Solar Panel,Abuja,260,8,124,2025-09-19,4
+5018,MC-011,1,Solar Panel,Abuja,223,4,102,2025-08-12,22
+5019,MC-010,3,Inverter,lagos,406,6,105,2025-02-15,17
+5020,MC-011,3,Inverter,port harcourt,440,5,131,2025-02-28,13
+5021,MC-013,1,Solar Panel,Abuja,468,4,139,2025-02-03,2
+5022,MC-013,1,Solar Panel,Abuja,548,11,130,2025-09-03,16
+5023,MC-001,5,Lithium Cell,Lagos,315,5,132,2025-10-22,15
+5024,MC-020,3,Inverter,Lagos,287,12,111,2025-06-22,14
+5025,MC-007,4,Charge Controller,Lagos,521,7,114,2025-07-08,18
+5026,MC-002,3,Inverter,Lagos,145,8,111,2025-02-15,15
+5027,MC-017,3,Inverter,Lagos,585,9,140,2025-08-11,2
+5028,MC-019,1, Solar Panel ,Abuja,442,8,137,2025-01-21,4
+5029,MC-009,4,Charge Controller,Abuja,323,6,104,2025-11-04,14
+5030,MC-012,1,Solar Panel,Port Harcourt,159,7,113,2025-08-09,5
+5031,MC-009,1,solar panel,Abuja,434,12,134,2025-09-20,24
+5032,MC-008,2,Battery,Abuja,169,10,125,2025-03-15,14
+5033,MC-015,2, Battery ,Port Harcourt,414,7,107,2025-12-28,25
+5034,MC-003,1,Solar Panel,Lagos,397,12,121,2025-05-23,0
+5035,MC-018,3,Inverter,Port Harcourt,511,8,132,2025-01-07,25
+5036,MC-011,1,Solar Panel,Abuja,223,11,110,2025-09-24,16
+5037,MC-008,4,Charge Controller,Abuja,529,12,136,2025-05-27,23
+5038,MC-018,5,Lithium Cell,Port Harcourt,342,8,125,2025-10-07,9
+5039,MC-007,2,Battery,Port Harcourt,500,12,108,2025-09-01,19
+5040,MC-018,4, Charge Controller ,Lagos,204,11,106,2025-12-06,2
+5041,MC-013,5,Lithium Cell,Abuja,355,7,131,2025-08-05,10
+5042,MC-014,4,Charge Controller,Abuja,110,8,109,2025-12-25,0
+5043,MC-011,1, Solar Panel ,Lagos,443,7,140,2025-08-04,15
+5044,MC-007,5,Lithium Cell,Lagos,527,4,125,2025-11-14,16
+5045,MC-018,5,Lithium Cell,Lagos,303,12,114,2025-09-20,18
+5046,MC-012,2,Battery,Lagos,265,9,139,2025-06-07,6
+5047,MC-003,2,Battery,Lagos,345,10,107,2025-07-27,13
+5048,MC-001,5,Lithium Cell,Port Harcourt,178,7,137,2025-11-12,11
+5049,MC-017,1,Solar Panel,Port Harcourt,273,5,131,2025-02-01,1
+5050,MC-005,5,Lithium Cell,Port Harcourt,274,6,108,2025-04-06,5
+5051,MC-015,3,Inverter,Port Harcourt,159,5,121,2025-07-15,13
+5052,MC-001,5,Lithium Cell,Abuja,121,7,112,2025-07-15,11
+5053,MC-004,3,Inverter,Abuja,95,9,106,2025-12-28,20
+5054,MC-011,4,Charge Controller,Port Harcourt,344,8,108,2025-12-24,24
+5055,MC-018,2,Battery,Abuja,458,10,112,2025-07-07,23
+5056,MC-004,2,Battery,Lagos,90,9,140,2025-01-08,8
+5057,MC-006,3,Inverter,Abuja,158,10,133,2025-08-21,6
+5058,MC-008,1,solar panel,Abuja,342,11,126,2025-09-02,24
+5059,MC-009,2,Battery,Port Harcourt,362,9,136,2025-09-17,13
+5060,MC-015,5,Lithium Cell,Port Harcourt,158,12,139,2025-11-25,1
+5061,MC-016,4,Charge Controller,Lagos,139,10,132,2025-07-10,16
+5062,MC-016,4,Charge Controller,Port Harcourt,356,12,119,2025-11-23,23
+5063,MC-006,3,Inverter,lagos,498,10,104,2025-06-24,12
+5064,MC-003,1,Solar Panel,Port Harcourt,309,10,131,2025-05-25,7
+5065,MC-015,1,Solar Panel,Port Harcourt,227,7,139,2025-12-04,1
+5066,MC-002,5,Lithium Cell,Abuja,445,12,110,2025-02-12,14
+5067,MC-019,2,Battery,Port Harcourt,509,9,134,2025-03-10,23
+5068,MC-010,2,Battery,Lagos,599,9,118,2025-05-20,21
+5069,MC-008,5,Lithium Cell,Port Harcourt,274,7,133,2025-11-07,21
+5070,MC-014,1,Solar Panel,Port Harcourt,107,4,107,2025-04-18,8
+5071,MC-008,1,Solar Panel,Lagos,462,11,131,2025-06-07,10
+5072,MC-003,3,Inverter,Abuja,202,11,140,2025-04-15,13
+5073,MC-020,3,Inverter,Abuja,413,8,136,2025-12-27,5
+5074,MC-011,4,Charge Controller,Port Harcourt,160,12,106,2025-07-19,18
+5075,MC-001,4,Charge Controller,Port Harcourt,157,8,114,2025-11-20,2
+5076,MC-010,3,Inverter,Abuja,226,7,123,2025-11-24,10
+5077,MC-020,3,Inverter,Lagos,365,11,134,2025-05-15,10
+5078,MC-017,2,Battery,Abuja,334,5,124,2025-06-01,11
+5079,MC-019,4,Charge Controller,Port Harcourt,457,10,135,2025-03-27,18
+5080,MC-010,5,Lithium Cell,Lagos,102,7,134,2025-01-18,5
+5081,MC-014,5,Lithium Cell,Abuja,145,12,120,2025-09-03,10
+5082,MC-003,1,Solar Panel,Abuja,106,6,107,2025-12-27,20
+5083,MC-017,4,Charge Controller,Lagos,426,11,126,2025-06-11,25
+5084,MC-003,3,Inverter,Port Harcourt,127,10,123,2025-01-26,12
+5085,MC-017,1,Solar Panel,Abuja,450,4,108,2025-07-14,4
+5086,MC-006,2,Battery,Port Harcourt,408,7,125,2025-07-17,9
+5087,MC-010,3,Inverter,Lagos,239,6,104,2025-08-01,18
+5088,MC-012,4,Charge Controller,Lagos,302,7,139,2025-12-16,19
+5089,MC-013,5,Lithium Cell,Lagos,256,8,136,2025-09-16,8
+5090,MC-018,4,Charge Controller,Abuja,174,11,115,2025-07-02,6
+5091,MC-009,2,Battery,Abuja,139,7,101,2025-08-12,14
+5092,MC-014,2,Battery,Port Harcourt,240,9,110,2025-05-28,25
+5093,MC-009,5,Lithium Cell,Lagos,134,6,137,2025-03-01,6
+5094,MC-017,2,Battery,Lagos,179,11,130,2025-02-24,18
+5095,MC-014,5,Lithium Cell,Port Harcourt,277,5,129,2025-04-02,17
+5096,MC-010,4,Charge Controller,Port Harcourt,403,8,126,2025-02-18,9
+5097,MC-005,4,Charge Controller,Port Harcourt,188,10,130,2025-12-26,3
+5098,MC-016,4,Charge Controller,Lagos,323,8,137,2025-02-15,24
+5099,MC-010,1,Solar Panel,Port Harcourt,465,12,120,2025-06-25,12
+5100,MC-013,5,Lithium Cell,Port Harcourt,192,9,120,2025-05-19,15
+5101,MC-005,3,Inverter,Abuja,176,6,112,2025-03-07,12
+5102,MC-008,1,Solar Panel,Abuja,113,6,108,2025-07-14,24
+5103,MC-017,1,Solar Panel,Abuja,222,7,110,2025-12-13,15
+5104,MC-020,3,Inverter,Abuja,405,7,139,2025-09-01,8
+5105,MC-004,3,Inverter,Lagos,466,7,133,2025-06-26,9
+5106,MC-018,1,Solar Panel,Port Harcourt,385,12,115,2025-06-20,16
+5107,MC-017,5,Lithium Cell,Lagos,281,4,113,2025-02-05,7
+5108,MC-003,4,Charge Controller,Port Harcourt,449,8,130,2025-02-15,23
+5109,MC-018,2,Battery,Lagos,145,12,117,2025-03-24,10
+5110,MC-010,5,Lithium Cell,Lagos,452,7,137,2025-06-27,5
+5111,MC-002,2,Battery,Port Harcourt,493,6,109,2025-05-25,21
+5112,MC-001,4,Charge Controller,Port Harcourt,242,7,127,2025-08-02,4
+5113,MC-011,5,Lithium Cell,Abuja,214,8,116,2025-10-11,1
+5114,MC-016,1,Solar Panel,Port Harcourt,184,11,123,2025-07-20,22
+5115,MC-015,5,Lithium Cell,Abuja,498,10,108,2025-10-04,16
+5116,MC-001,3,Inverter,Port Harcourt,408,4,119,2025-12-20,13
+5117,MC-019,4,Charge Controller,Port Harcourt,151,7,108,2025-08-08,16
+5118,MC-008,4,Charge Controller,Lagos,393,10,116,2025-02-24,21
+5119,MC-008,3,Inverter,Port Harcourt,511,5,105,2025-02-17,25
+5120,MC-015,2,Battery,Lagos,80,8,116,2025-12-10,0
+5121,MC-017,3,Inverter,Lagos,486,6,123,2025-12-19,7
+5122,MC-016,1,Solar Panel, ABUJA ,226,11,114,2025-04-10,22
+5123,MC-016,1,Solar Panel,Lagos,96,6,136,2025-04-18,20
+5124,MC-004,2,Battery,Lagos,393,9,118,2025-07-23,4
+5125,MC-014,3,Inverter,Port Harcourt,160,6,115,2025-05-04,22
+5126,MC-010,2,Battery,Abuja,359,9,134,2025-02-19,16
+5127,MC-008,2,Battery,Abuja,363,6,106,2025-08-03,14
+5128,MC-018,5, Lithium Cell ,Lagos,336,10,137,2025-02-06,9
+5129,MC-001,2,Battery,Lagos,270,6,103,2025-10-15,24
+5130,MC-003,5,Lithium Cell, ABUJA ,448,9,131,2025-01-17,9
+5131,MC-018,5,Lithium Cell,Port Harcourt,258,6,108,2025-10-14,7
+5132,MC-008,4,Charge Controller,Port Harcourt,345,11,135,2025-04-28,18
+5133,MC-002,5,Lithium Cell,Abuja,539,6,121,2025-03-20,0
+5134,MC-009,5,Lithium Cell,Abuja,111,5,108,2025-03-19,20
+5135,MC-005,5,Lithium Cell,Port Harcourt,135,8,128,2025-01-23,10
+5136,MC-019,5,Lithium Cell,Port Harcourt,590,5,133,2025-03-13,8
+5137,MC-020,2,Battery,Lagos,545,4,121,2025-07-15,11
+5138,MC-020,2, Battery ,Port Harcourt,217,6,130,2025-09-24,1
+5139,MC-003,1,Solar Panel,Lagos,482,12,120,2025-08-14,2
+5140,MC-020,1,Solar Panel,Port Harcourt,315,8,117,2025-02-18,7
+5141,MC-010,4,Charge Controller,Abuja,425,7,103,2025-03-13,18
+5142,MC-019,1,Solar Panel,Port Harcourt,261,11,126,2025-04-13,12
+5143,MC-018,1,Solar Panel,Lagos,247,11,114,2025-07-07,19
+5144,MC-006,4,Charge Controller,Abuja,578,7,135,2025-07-14,2
+5145,MC-020,1,Solar Panel,Port Harcourt,99,12,112,2025-12-09,16
+5146,MC-009,4,Charge Controller,Port Harcourt,185,9,104,2025-03-24,24
+5147,MC-004,3,Inverter,Lagos,100,9,125,2025-08-03,12
+5148,MC-002,3,Inverter,Abuja,389,10,139,2025-04-16,1
+5149,MC-007,2,Battery,Lagos,399,10,128,2025-08-18,22
+5150,MC-015,2,Battery,Port Harcourt,466,6,114,2025-05-18,22
+5151,MC-012,4,Charge Controller,Abuja,311,5,119,2025-06-12,19
+5152,MC-016,2,Battery,lagos,91,8,105,2025-04-18,22
+5153,MC-012,3,Inverter,Port Harcourt,320,8,106,2025-07-04,12
+5154,MC-010,4,Charge Controller,Lagos,589,8,115,2025-03-13,6
+5155,MC-017,4,Charge Controller,Lagos,175,9,128,2025-03-16,18
+5156,MC-001,3,Inverter,Port Harcourt,480,5,124,2025-02-13,8
+5157,MC-016,1,Solar Panel,Abuja,413,8,105,2025-01-02,11
+5158,MC-006,3,Inverter,Abuja,560,10,140,2025-06-12,0
+5159,MC-002,5,Lithium Cell,Port Harcourt,500,10,105,2025-05-03,14
+5160,MC-005,4,Charge Controller,Abuja,599,8,120,2025-08-12,15
+5161,MC-009,1,Solar Panel,Lagos,305,7,134,2025-01-18,12
+5162,MC-018,1,Solar Panel,Lagos,160,12,122,2025-05-12,3
+5163,MC-013,1,Solar Panel,Abuja,240,7,111,2025-03-11,19
+5164,MC-012,4,Charge Controller,Port Harcourt,590,7,116,2025-06-11,22
+5165,MC-003,2,Battery,Port Harcourt,184,8,108,2025-08-17,24
+5166,MC-016,4,Charge Controller,Lagos,134,9,117,2025-07-17,23
+5167,MC-011,4,Charge Controller,Abuja,267,9,114,2025-10-27,4
+5168,MC-009,5,Lithium Cell,Abuja,244,6,113,2025-07-20,21
+5169,MC-016,3,Inverter,Lagos,216,8,118,2025-07-09,20
+5170,MC-002,4,Charge Controller,Abuja,241,5,103,2025-04-10,11
+5171,MC-018,5,Lithium Cell,Lagos,574,6,124,2025-02-10,14
+5172,MC-005,3,Inverter,Lagos,478,7,135,2025-05-26,4
+5173,MC-009,4,Charge Controller,Lagos,579,10,108,2025-03-11,0
+5174,MC-013,3,Inverter,Port Harcourt,360,9,115,2025-02-16,6
+5175,MC-003,3,Inverter,Port Harcourt,87,8,106,2025-01-06,10
+5176,MC-014,4,Charge Controller,Lagos,575,4,127,2025-06-26,17
+5177,MC-020,4,Charge Controller,Port Harcourt,338,8,113,2025-05-28,7
+5178,MC-006,4,Charge Controller,Port Harcourt,107,6,135,2025-02-22,2
+5179,MC-015,3,Inverter, ABUJA ,90,7,105,2025-06-01,24
+5180,MC-016,5,Lithium Cell,Abuja,488,8,135,2025-11-25,25
+5181,MC-009,1,Solar Panel,Abuja,104,4,137,2025-03-08,10
+5182,MC-012,4,Charge Controller,Port Harcourt,540,9,120,2025-05-03,20
+5183,MC-006,3,Inverter,Port Harcourt,296,4,109,2025-09-10,21
+5184,MC-012,2,Battery,Lagos,438,6,128,2025-01-01,12
+5185,MC-018,5,Lithium Cell,Lagos,289,4,112,2025-06-03,24
+5186,MC-016,5,Lithium Cell,Lagos,304,11,127,2025-12-06,8
+5187,MC-006,1,Solar Panel,Port Harcourt,445,12,101,2025-03-24,20
+5188,MC-012,4,Charge Controller,Port Harcourt,530,10,133,2025-10-04,3
+5189,MC-013,4,Charge Controller,Abuja,593,7,125,2025-10-18,18
+5190,MC-015,1,Solar Panel,Port Harcourt,537,8,138,2025-01-20,1
+5191,MC-009,3,Inverter,Lagos,400,7,131,2025-09-13,1
+5192,MC-005,2,Battery,Abuja,197,5,133,2025-05-09,2
+5193,MC-012,2,Battery,Lagos,544,7,135,2025-01-28,13
+5194,MC-003,2,Battery,Abuja,189,12,129,2025-08-08,2
+5195,MC-003,4,Charge Controller,Lagos,235,9,112,2025-02-11,1
+5196,MC-006,3,Inverter,Lagos,477,4,140,2025-08-16,2
+5197,MC-007,1,Solar Panel,Port Harcourt,521,10,101,2025-06-23,10
+5198,MC-006,3,Inverter,Port Harcourt,211,6,138,2025-08-02,4
+5199,MC-020,3,Inverter,Lagos,446,8,113,2025-01-03,22
+5200,MC-014,2,Battery,Port Harcourt,284,6,105,2025-11-09,13
+5201,MC-017,3,Inverter,Port Harcourt,206,5,123,2025-09-23,13
+5202,MC-010,2,Battery,Abuja,160,11,115,2025-08-13,6
+5203,MC-012,4,Charge Controller,Port Harcourt,509,9,119,2025-10-15,21
+5204,MC-001,3,inverter,Abuja,501,9,109,2025-10-28,8
+5205,MC-019,4,Charge Controller,Abuja,186,12,107,2025-08-07,2
+5206,MC-012,3,Inverter,Lagos,103,6,131,2025-02-12,5
+5207,MC-020,4,Charge Controller,Port Harcourt,142,7,102,2025-07-14,7
+5208,MC-015,5,Lithium Cell,Port Harcourt,490,7,134,2025-10-07,15
+5209,MC-003,3,Inverter,Lagos,83,6,140,2025-12-09,21
+5210,MC-012,4,Charge Controller,Lagos,454,4,107,2025-06-14,17
+5211,MC-004,5,Lithium Cell,Port Harcourt,388,12,137,2025-02-03,18
+5212,MC-010,2,Battery,Lagos,381,9,116,2025-04-19,13
+5213,MC-006,4,Charge Controller,Lagos,187,11,109,2025-02-26,16
+5214,MC-014,2,Battery,Lagos,201,10,101,2025-04-05,25
+5215,MC-010,1,Solar Panel,Port Harcourt,109,10,108,2025-08-10,17
+5216,MC-009,1,Solar Panel,Abuja,194,10,122,2025-08-07,20
+5217,MC-004,5,Lithium Cell,Lagos,483,8,118,2025-12-20,8
+5218,MC-013,2,Battery,Abuja,447,10,122,2025-08-04,1
+5219,MC-018,3,Inverter,Port Harcourt,410,10,115,2025-11-04,22
+5220,MC-008,3,Inverter,Lagos,579,4,124,2025-07-19,3
+5221,MC-012,1,Solar Panel,Port Harcourt,457,8,114,2025-10-25,18
+5222,MC-012,1,Solar Panel,Abuja,134,5,114,2025-05-19,8
+5223,MC-010,4,Charge Controller,Port Harcourt,179,5,126,2025-04-27,8
+5224,MC-010,3,Inverter,Lagos,369,4,132,2025-01-13,19
+5225,MC-001,1,Solar Panel,Port Harcourt,296,12,101,2025-12-16,13
+5226,MC-003,3,Inverter,Port Harcourt,256,5,129,2025-11-25,4
+5227,MC-015,4,Charge Controller,Abuja,407,5,108,2025-06-22,17
+5228,MC-018,1,Solar Panel,Port Harcourt,196,7,107,2025-07-11,17
+5229,MC-014,2,Battery,Lagos,112,10,125,2025-04-22,22
+5230,MC-017,4,Charge Controller,Abuja,573,5,136,2025-12-28,5
+5231,MC-006,5,Lithium Cell,Abuja,438,10,138,2025-09-22,12
+5232,MC-019,4,Charge Controller,Port Harcourt,231,11,126,2025-06-03,22
+5233,MC-014,4,Charge Controller,Lagos,126,8,105,2025-05-13,7
+5234,MC-006,2,Battery,Abuja,503,12,130,2025-07-16,3
+5235,MC-010,2,Battery,Lagos,592,6,103,2025-12-12,18
+5236,MC-015,2,Battery,Port Harcourt,445,8,107,2025-04-26,4
+5237,MC-012,2,Battery,Lagos,203,6,113,2025-10-06,11
+5238,MC-010,3,Inverter,Abuja,351,5,116,2025-06-01,5
+5239,MC-018,5,Lithium Cell,Abuja,214,8,132,2025-02-09,0
+5240,MC-013,3,Inverter,Abuja,243,12,109,2025-10-03,17
+5241,MC-019,2,Battery,Port Harcourt,346,8,104,2025-07-25,11
+5242,MC-012,5,Lithium Cell,Lagos,301,12,118,2025-10-24,11
+5243,MC-003,2,Battery,Lagos,389,4,107,2025-10-04,6
+5244,MC-003,3,Inverter,Abuja,224,4,127,2025-10-05,21
+5245,MC-006,5,Lithium Cell,Port Harcourt,168,12,123,2025-10-16,6
+5246,MC-016,1,Solar Panel,Abuja,110,12,136,2025-02-05,9
+5247,MC-005,3,Inverter,Abuja,238,10,102,2025-10-16,25
+5248,MC-011,5,Lithium Cell,Port Harcourt,253,5,134,2025-03-02,3
+5249,MC-001,1,Solar Panel,Abuja,504,4,110,2025-03-23,19
+5250,MC-003,5,Lithium Cell,Port Harcourt,80,9,105,2025-04-13,7
+5251,MC-001,4,Charge Controller,Abuja,327,8,104,2025-10-12,16
+5252,MC-008,3,Inverter,Port Harcourt,504,6,113,2025-03-07,8
+5253,MC-006,4,Charge Controller,Abuja,323,8,139,2025-09-19,8
+5254,MC-010,5,Lithium Cell,Lagos,417,7,103,2025-04-18,2
+5255,MC-007,1,Solar Panel,Port Harcourt,125,10,136,2025-03-12,21
+5256,MC-013,3,Inverter,Lagos,218,10,115,2025-06-26,6
+5257,MC-003,4,Charge Controller,Abuja,567,4,104,2025-08-02,12
+5258,MC-007,1,Solar Panel,Abuja,243,11,115,2025-06-11,4
+5259,MC-002,2,Battery,Lagos,277,7,109,2025-12-22,7
+5260,MC-009,4,Charge Controller,Abuja,229,5,112,2025-12-12,21
+5261,MC-004,1,Solar Panel,Lagos,360,12,134,2025-09-27,18
+5262,MC-008,4,Charge Controller,Port Harcourt,96,5,120,2025-11-17,5
+5263,MC-016,2,Battery,Abuja,550,9,139,2025-08-15,1
+5264,MC-001,2,Battery,Lagos,529,10,135,2025-01-10,5
+5265,MC-001,1,Solar Panel,Lagos,104,7,128,2025-08-20,20
+5266,MC-002,1, Solar Panel , ABUJA ,424,8,140,2025-09-12,22
+5267,MC-012,4,Charge Controller,Abuja,227,10,128,2025-09-19,14
+5268,MC-020,3,Inverter,Abuja,246,11,133,2025-09-10,24
+5269,MC-013,2,Battery,Port Harcourt,241,9,119,2025-11-04,20
+5270,MC-017,1,Solar Panel,Abuja,468,4,132,2025-07-09,15
+5271,MC-011,5,Lithium Cell,Port Harcourt,589,11,104,2025-11-05,0
+5272,MC-002,3,Inverter,Port Harcourt,320,10,103,2025-05-07,20
+5273,MC-003,5,Lithium Cell,Lagos,581,11,110,2025-05-11,21
+5274,MC-007,5,Lithium Cell,Port Harcourt,536,8,109,2025-11-08,25
+5275,MC-016,3,Inverter,Abuja,390,7,103,2025-01-17,21
+5276,MC-013,3,Inverter,Abuja,146,6,108,2025-05-10,12
+5277,MC-009,3,Inverter,Abuja,208,4,128,2025-07-25,12
+5278,MC-016,1,Solar Panel,Port Harcourt,310,10,123,2025-01-01,5
+5279,MC-004,4,Charge Controller,Lagos,236,12,128,2025-06-15,8
+5280,MC-004,2,Battery,Lagos,418,9,104,2025-01-10,17
+5281,MC-002,5,Lithium Cell,Port Harcourt,421,5,118,2025-04-17,15
+5282,MC-002,1,Solar Panel,Lagos,564,12,116,2025-05-07,18
+5283,MC-011,3,Inverter,Lagos,133,9,119,2025-09-28,20
+5284,MC-016,5,Lithium Cell,Abuja,160,5,128,2025-07-16,21
+5285,MC-017,4,Charge Controller,Port Harcourt,337,12,127,2025-01-17,2
+5286,MC-005,2,Battery,Lagos,268,12,118,2025-12-19,23
+5287,MC-002,3,Inverter,Abuja,547,4,128,2025-02-16,6
+5288,MC-020,3, Inverter ,Lagos,528,6,128,2025-08-19,25
+5289,MC-020,2,Battery,Abuja,498,4,106,2025-12-19,4
+5290,MC-013,2,Battery,Lagos,154,10,130,2025-10-04,6
+5291,MC-011,2,Battery,Port Harcourt,202,9,120,2025-01-08,23
+5292,MC-007,5,Lithium Cell,Port Harcourt,343,4,106,2025-12-09,14
+5293,MC-014,2,Battery,Abuja,403,7,140,2025-01-14,9
+5294,MC-018,5,Lithium Cell,Lagos,545,10,133,2025-07-22,2
+5295,MC-020,2,Battery,Abuja,545,10,114,2025-11-10,7
+5296,MC-011,5,Lithium Cell,Lagos,480,4,127,2025-06-25,13
+5297,MC-013,3,Inverter,Lagos,386,7,128,2025-01-16,18
+5298,MC-019,1,Solar Panel,Lagos,427,9,138,2025-08-09,8
+5299,MC-005,5,Lithium Cell,Abuja,412,12,102,2025-05-25,18
+5300,MC-016,3,Inverter,Port Harcourt,579,8,127,2025-11-05,3

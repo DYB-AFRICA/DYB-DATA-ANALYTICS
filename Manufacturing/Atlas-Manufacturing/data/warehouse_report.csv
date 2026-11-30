@@ -1,0 +1,151 @@
+warehouse_id,product_id,product_name,plant,supplier,inventory_level,reorder_level,lead_time_days,storage_cost
+7000,4,Charge Controller,Lagos,Beta,66,105,9,1511
+7001,4,Charge Controller,Abuja,Alpha,338,79,6,3225
+7002,2,Battery,Lagos,Alpha,101,93,11,4440
+7003,4,Charge Controller,Abuja,Beta,443,54,10,4526
+7004,1,Solar Panel,Lagos,beta,139,71,12,2661
+7005,2,Battery,Lagos,Beta,492,57,10,5036
+7006,1,Solar Panel,Lagos,Beta,171,117,2,1020
+7007,3, Inverter ,Lagos,Alpha,335,114,5,1790
+7008,3,Inverter,Lagos,Gamma,433,63,9,2022
+7009,2,Battery,Lagos,Gamma,298,100,8,5395
+7010,2,Battery,Abuja,Gamma,134,55,3,4946
+7011,3,Inverter,Port Harcourt,Alpha,196,83,15,1409
+7012,5,Lithium Cell,Abuja, ALPHA ,140,51,3,4692
+7013,5,Lithium Cell,Abuja,Alpha,62,74,14,5965
+7014,4,Charge Controller,Lagos,Beta,165,47,2,5864
+7015,3,Inverter,Port Harcourt,Gamma,90,104,6,4698
+7016,2,battery,Port Harcourt,Beta,475,114,9,2532
+7017,4,Charge Controller,Abuja,Gamma,123,37,9,4757
+7018,4,Charge Controller,Abuja,Beta,413,67,14,2576
+7019,3,Inverter,Port Harcourt,Beta,474,102,10,2194
+7020,5,Lithium Cell,Lagos,Gamma,407,83,9,2707
+7021,1,Solar Panel,Lagos,Beta,424,45,11,4341
+7022,2,Battery,Lagos,Gamma,280,40,12,4481
+7023,1,Solar Panel,Lagos,Alpha,463,86,10,2307
+7024,3,Inverter,Port Harcourt,Gamma,299,36,2,2636
+7025,3,Inverter,Lagos,Beta,322,38,6,2299
+7026,1,Solar Panel,Port Harcourt,Alpha,125,90,5,2736
+7027,1,Solar Panel,Lagos, BETA ,199,103,7,3019
+7028,2,Battery,Port Harcourt,Gamma,163,107,10,3371
+7029,3,Inverter,Port Harcourt,Alpha,128,100,7,2382
+7030,5,Lithium Cell,Lagos,gamma,414,35,11,6000
+7031,2,Battery,Lagos,alpha,478,89,6,2549
+7032,3,Inverter,Lagos,Alpha,329,104,5,2900
+7033,5,Lithium Cell,Port Harcourt,Gamma,165,61,12,4215
+7034,2,Battery,Lagos,Gamma,207,45,8,2113
+7035,5,Lithium Cell,Port Harcourt,Beta,38,116,4,5568
+7036,5,Lithium Cell,Abuja,Gamma,179,43,6,1173
+7037,5,Lithium Cell,Lagos,Beta,424,108,3,2867
+7038,3,Inverter,Port Harcourt,alpha,108,104,12,5916
+7039,5,Lithium Cell,Port Harcourt,Beta,257,97,13,5310
+7040,2,Battery,Abuja,Beta,335,64,10,2708
+7041,3,Inverter,Port Harcourt,Beta,476,100,4,3916
+7042,2,Battery,Port Harcourt,Gamma,100,79,9,1712
+7043,1,Solar Panel,Port Harcourt,Alpha,137,85,13,4983
+7044,5,Lithium Cell,Port Harcourt,Gamma,157,41,15,5491
+7045,1,Solar Panel,Port Harcourt,Beta,105,80,10,3933
+7046,3,Inverter,Port Harcourt,alpha,113,51,11,5235
+7047,2,Battery,Lagos,Beta,301,55,9,1635
+7048,4,Charge Controller,Abuja,Alpha,465,44,11,5416
+7049,4,Charge Controller,Port Harcourt, GAMMA ,369,64,7,5484
+7050,5,Lithium Cell,Abuja,gamma,272,50,9,2898
+7051,2,Battery,Abuja,Beta,258,109,12,4878
+7052,2,Battery,Port Harcourt,Alpha,191,76,6,4558
+7053,4,Charge Controller,Port Harcourt,Beta,155,78,15,4591
+7054,4,Charge Controller,Port Harcourt,Beta,242,101,5,2246
+7055,2,Battery,Port Harcourt,Alpha,47,65,2,2441
+7056,4,charge controller,Abuja,Alpha,26,117,2,4205
+7057,3,Inverter,Port Harcourt,Beta,393,60,11,1874
+7058,1,Solar Panel,Abuja,Gamma,265,44,8,4503
+7059,4,Charge Controller,Abuja,Alpha,159,59,11,1475
+7060,1,Solar Panel,Port Harcourt,Gamma,223,118,3,2862
+7061,1,Solar Panel,Lagos,Gamma,190,60,9,4729
+7062,2,Battery,Port Harcourt,Gamma,350,43,15,1284
+7063,1,Solar Panel,Abuja,alpha,427,105,9,3685
+7064,2,Battery,Port Harcourt,Beta,138,86,13,5408
+7065,2,Battery,Port Harcourt,Gamma,147,32,14,1849
+7066,2,Battery,Port Harcourt,Alpha,149,66,2,4038
+7067,4,Charge Controller,Lagos,Gamma,272,81,6,2018
+7068,4,Charge Controller,Abuja,Gamma,182,38,10,3920
+7069,4, Charge Controller ,Abuja,Alpha,282,48,9,5776
+7070,3,Inverter,Abuja, BETA ,385,117,10,4482
+7071,5,Lithium Cell,Abuja,Beta,329,62,14,3440
+7072,4,Charge Controller,Lagos,Gamma,313,110,3,4239
+7073,2,Battery,Port Harcourt,Alpha,174,77,13,1103
+7074,4,Charge Controller,Abuja,Gamma,54,87,5,1161
+7075,5,lithium cell,Port Harcourt,Alpha,287,53,5,1556
+7076,2,Battery,Abuja,Beta,233,111,12,5620
+7077,5,Lithium Cell,Port Harcourt,Gamma,207,55,3,5524
+7078,5,Lithium Cell,Abuja,Alpha,147,111,11,2235
+7079,5,Lithium Cell,Lagos,Beta,108,68,13,1055
+7080,2,Battery,Lagos,Beta,239,103,12,1174
+7081,5,Lithium Cell,Port Harcourt,Gamma,248,96,12,3321
+7082,3,Inverter,Port Harcourt,Alpha,431,96,8,3983
+7083,3,Inverter,Port Harcourt,Alpha,422,47,3,1630
+7084,3,Inverter,Abuja,Alpha,197,112,12,5286
+7085,5,Lithium Cell,Abuja,Alpha,135,93,7,3369
+7086,2,Battery,Port Harcourt,Beta,328,105,12,5817
+7087,4,Charge Controller,Port Harcourt,Beta,312,53,10,3393
+7088,5,Lithium Cell,Port Harcourt,Alpha,273,35,7,4828
+7089,2,Battery,Lagos,Alpha,457,106,10,3189
+7090,3,Inverter,Abuja,Gamma,302,104,8,2222
+7091,3, Inverter ,Port Harcourt,Alpha,379,81,15,2147
+7092,5,Lithium Cell,Abuja,Beta,400,120,5,2601
+7093,4,Charge Controller,Lagos,Gamma,99,68,8,4018
+7094,4,Charge Controller,Lagos,Alpha,100,81,12,1765
+7095,3,Inverter,Lagos,Beta,470,43,13,5061
+7096,3,Inverter,Port Harcourt,Beta,254,38,2,3985
+7097,5,Lithium Cell,Abuja,Beta,58,84,2,4973
+7098,1,Solar Panel,Abuja,Gamma,140,117,11,2272
+7099,4,Charge Controller,Abuja,Gamma,290,69,15,3724
+7100,3,Inverter,Port Harcourt,Beta,356,40,15,3698
+7101,4,Charge Controller,Port Harcourt,Gamma,45,110,4,4085
+7102,3,Inverter,Lagos,Alpha,210,33,12,5296
+7103,2,Battery,Lagos,Gamma,292,47,12,5018
+7104,2,Battery,Port Harcourt,Beta,287,69,7,3311
+7105,1,Solar Panel,Lagos,Gamma,355,85,10,5420
+7106,2,Battery,Port Harcourt, GAMMA ,89,64,11,2214
+7107,4,Charge Controller,Abuja,Alpha,367,98,2,1063
+7108,3,Inverter,Abuja,Gamma,185,66,5,3584
+7109,5,Lithium Cell,Abuja,Beta,50,119,2,4161
+7110,3,inverter,Port Harcourt,Gamma,243,108,12,4350
+7111,1,Solar Panel,Port Harcourt,Gamma,126,92,9,4506
+7112,2,Battery,Port Harcourt,Gamma,386,109,4,4903
+7113,5,Lithium Cell,Port Harcourt,Beta,218,78,8,4687
+7114,1,Solar Panel,Port Harcourt,Gamma,378,49,15,1674
+7115,5,Lithium Cell,Port Harcourt,Gamma,43,108,14,5016
+7116,3,Inverter,Abuja,gamma,284,34,15,4195
+7117,2,Battery,Port Harcourt,Beta,108,88,5,2358
+7118,4,Charge Controller,Abuja,Beta,41,112,2,2733
+7119,3,Inverter,Abuja,Gamma,93,45,12,5447
+7120,4,Charge Controller,Lagos,Gamma,165,40,13,5918
+7121,1,Solar Panel,Lagos,Alpha,428,117,11,2479
+7122,1,Solar Panel,Port Harcourt,Beta,39,78,8,2007
+7123,2,Battery,Abuja,Beta,379,56,8,4939
+7124,1,Solar Panel,Lagos,Alpha,398,50,8,2828
+7125,4,Charge Controller,Lagos,Beta,151,45,11,1696
+7126,5,Lithium Cell,Abuja,Gamma,277,89,2,4783
+7127,4,Charge Controller,Abuja,Beta,320,86,4,3224
+7128,4,Charge Controller,Lagos,Beta,172,106,9,5572
+7129,5,Lithium Cell,Abuja,Alpha,130,65,7,3367
+7130,5,Lithium Cell,Port Harcourt,Alpha,405,47,14,1518
+7131,3,Inverter,Lagos, BETA ,342,31,7,4695
+7132,4,Charge Controller,Port Harcourt,Alpha,329,99,10,1576
+7133,4,Charge Controller,Lagos,Gamma,134,101,4,5674
+7134,4,Charge Controller,Port Harcourt,Beta,161,54,11,4561
+7135,3,Inverter,Port Harcourt,Beta,278,78,14,5348
+7136,5,Lithium Cell,Abuja,Beta,200,110,4,2051
+7137,2,Battery,Port Harcourt,Alpha,432,98,9,3789
+7138,3,Inverter,Abuja,Beta,466,71,6,5721
+7139,1,Solar Panel,Lagos,Beta,251,40,6,4877
+7140,1,Solar Panel,Abuja,Gamma,68,116,11,1646
+7141,1,Solar Panel,Port Harcourt,Gamma,488,97,7,1747
+7142,3,Inverter,Port Harcourt,Alpha,264,102,15,2400
+7143,5,Lithium Cell,Abuja,Alpha,167,108,2,4276
+7144,1,Solar Panel,Lagos, ALPHA ,141,106,11,5790
+7145,2,Battery,Port Harcourt,Beta,376,77,2,5922
+7146,4,Charge Controller,Lagos, GAMMA ,497,105,11,4610
+7147,2, Battery ,Lagos,Beta,181,47,8,5164
+7148,5,Lithium Cell,Abuja,Gamma,221,119,2,4943
+7149,5,Lithium Cell,Port Harcourt,Beta,38,42,12,4529
