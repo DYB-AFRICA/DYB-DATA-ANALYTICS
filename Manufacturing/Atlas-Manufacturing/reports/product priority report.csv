@@ -1,0 +1,16 @@
+product_id,plant,total_units_produced,total_inventory,total_reorder,max_lead_time,priority
+1,Port Harcourt,6123,1621,689,15,Normal
+2,Port Harcourt,6534,3940,1355,15,Normal
+3,Abuja,5959,1912,549,15,Normal
+4,Port Harcourt,8543,1613,559,15,Normal
+5,Port Harcourt,6446,2336,829,15,Normal
+4,Abuja,7413,3503,995,15,Normal
+3,Port Harcourt,6345,4904,1330,15,Normal
+5,Abuja,4832,2767,1298,14,Normal
+3,Lagos,7993,2441,426,13,Normal
+4,Lagos,5896,2134,889,13,Normal
+5,Lagos,6891,1353,294,13,Normal
+1,Lagos,5060,3159,880,12,Normal
+2,Abuja,5314,1339,395,12,Normal
+2,Lagos,7907,3326,782,12,Normal
+1,Abuja,7282,900,382,11,Normal

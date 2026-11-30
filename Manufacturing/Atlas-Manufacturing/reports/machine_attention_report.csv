@@ -1,0 +1,61 @@
+maintenance_id,machine_id,plant,last_service_date,maintenance_cost,downtime_hours,breakdown_count,technician,machine_status
+9003,MC-009,Lagos,2025-08-02,5571,0,5,John,Needs Immediate Maintenance
+9004,MC-012,Port Harcourt,2025-06-11,2589,27,3,Grace,Needs Immediate Maintenance
+9006,MC-019,Port Harcourt,2025-03-16,3709,19,5,Peter,Needs Immediate Maintenance
+9007,MC-008,Abuja,2025-06-02,2673,15,5,Grace,Needs Immediate Maintenance
+9009,MC-013,Lagos,2025-02-14,971,29,5,Grace,Needs Immediate Maintenance
+9018,MC-006,Lagos,2025-08-24,2784,21,3,Peter,Needs Immediate Maintenance
+9021,MC-005,Lagos,2025-11-01,2139,28,3,John,Needs Immediate Maintenance
+9022,MC-004,Port Harcourt,2025-01-22,1158,27,4,Grace,Needs Immediate Maintenance
+9027,MC-019,Port Harcourt,2025-04-15,2353,15,5,John,Needs Immediate Maintenance
+9028,MC-015,Lagos,2025-07-20,3877,23,1,Ada,Needs Immediate Maintenance
+9033,MC-011,Lagos,2025-07-26,5613,27,3,Peter,Needs Immediate Maintenance
+9035,MC-006,Port Harcourt,2025-07-28,3599,24,2,Grace,Needs Immediate Maintenance
+9036,MC-012,Port Harcourt,2025-10-22,5526,28,4,Ada,Needs Immediate Maintenance
+9039,MC-012,Port Harcourt,2025-12-20,2354,17,6,Grace,Needs Immediate Maintenance
+9040,MC-004,Lagos,2025-12-01,5938,10,5,Grace,Needs Immediate Maintenance
+9041,MC-016,Lagos,2025-12-15,4684,29,5,Grace,Needs Immediate Maintenance
+9042,MC-015,Port Harcourt,2025-11-20,2044,29,6,Peter,Needs Immediate Maintenance
+9043,MC-014,Abuja,2025-03-18,2395,18,5,John,Needs Immediate Maintenance
+9044,MC-002,Lagos,2025-08-22,2898,21,2,Grace,Needs Immediate Maintenance
+9046,MC-012,Lagos,2025-02-20,3621,29,0,Ada,Needs Immediate Maintenance
+9047,MC-018,Port Harcourt,2025-10-08,1240,21,4,Grace,Needs Immediate Maintenance
+9048,MC-015,Lagos,2025-01-15,4702,27,2,Grace,Needs Immediate Maintenance
+9049,MC-002,Port Harcourt,2025-03-12,5772,11,5,Peter,Needs Immediate Maintenance
+9050,MC-009,Abuja,2025-11-16,4060,21,3,Ada,Needs Immediate Maintenance
+9053,MC-006,Lagos,2025-02-24,1327,18,5,Ada,Needs Immediate Maintenance
+9054,MC-002,Abuja,2025-01-11,1978,13,6,John,Needs Immediate Maintenance
+9055,MC-011,Abuja,2025-07-26,2491,26,0,Ada,Needs Immediate Maintenance
+9056,MC-014,Lagos,2025-11-03,4234,29,1,John,Needs Immediate Maintenance
+9058,MC-020,Port Harcourt,2025-05-25,2786,10,5,Grace,Needs Immediate Maintenance
+9059,MC-004,Port Harcourt,2025-02-08,2189,7,6,Peter,Needs Immediate Maintenance
+9063,MC-010,Port Harcourt,2025-07-21,1758,22,1,Grace,Needs Immediate Maintenance
+9064,MC-003,Abuja,2025-12-16,2451,25,2,Ada,Needs Immediate Maintenance
+9067,MC-015,Abuja,2025-05-05,3746,19,6,Peter,Needs Immediate Maintenance
+9069,MC-003,Abuja,2025-11-02,4674,4,6,Grace,Needs Immediate Maintenance
+9070,MC-014,Port Harcourt,2025-12-23,5780,18,6,Grace,Needs Immediate Maintenance
+9075,MC-013,Port Harcourt,2025-03-16,4405,5,5,Ada,Needs Immediate Maintenance
+9076,MC-012,Lagos,2025-07-08,1544,29,0,Peter,Needs Immediate Maintenance
+9078,MC-017,Port Harcourt,2025-12-11,5443,22,1,Ada,Needs Immediate Maintenance
+9079,MC-018,Lagos,2025-07-22,2638,26,2,John,Needs Immediate Maintenance
+9082,MC-012,Lagos,2025-08-04,2944,29,6,Peter,Needs Immediate Maintenance
+9087,MC-015,Port Harcourt,2025-01-11,5564,15,6,Grace,Needs Immediate Maintenance
+9089,MC-006,Lagos,2025-07-04,4091,25,6,Ada,Needs Immediate Maintenance
+9090,MC-017,Abuja,2025-12-26,1960,21,2,Peter,Needs Immediate Maintenance
+9092,MC-009,Lagos,2025-08-04,5992,9,6,John,Needs Immediate Maintenance
+9093,MC-009,Lagos,2025-07-23,4581,23,0,Peter,Needs Immediate Maintenance
+9094,MC-004,Port Harcourt,2025-07-15,1816,25,3,Ada,Needs Immediate Maintenance
+9096,MC-007,Abuja,2025-11-16,5766,22,2,Grace,Needs Immediate Maintenance
+9098,MC-015,Abuja,2025-12-19,4671,4,5,Ada,Needs Immediate Maintenance
+9100,MC-014,Port Harcourt,2025-06-19,1408,28,5,John,Needs Immediate Maintenance
+9102,MC-013,Abuja,2025-04-05,4496,14,5,Ada,Needs Immediate Maintenance
+9103,MC-008,Lagos,2025-04-14,5640,29,1,Ada,Needs Immediate Maintenance
+9105,MC-018,Lagos,2025-11-15,5766,15,6,Grace,Needs Immediate Maintenance
+9106,MC-001,Port Harcourt,2025-10-20,2192,27,6,Ada,Needs Immediate Maintenance
+9107,MC-011,Port Harcourt,2025-08-16,5661,6,6,Grace,Needs Immediate Maintenance
+9108,MC-013,Port Harcourt,2025-01-18,3469,29,2,Ada,Needs Immediate Maintenance
+9109,MC-003,Port Harcourt,2025-02-19,3302,23,3,Ada,Needs Immediate Maintenance
+9111,MC-014,Port Harcourt,2025-05-11,4801,27,4,Grace,Needs Immediate Maintenance
+9112,MC-010,Port Harcourt,2025-10-05,3344,23,3,Grace,Needs Immediate Maintenance
+9114,MC-011,Port Harcourt,2025-05-02,4406,12,6,Peter,Needs Immediate Maintenance
+9118,MC-001,Abuja,2025-11-04,3488,23,1,Peter,Needs Immediate Maintenance
