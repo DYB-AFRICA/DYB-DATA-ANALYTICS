@@ -1,2 +1,2 @@
 # DYB-DATA-ANALYTICS
-Dta analytics, business intelligence and operational insights across business domains.
+Data analytics, business intelligence and operational insights across business domains.
